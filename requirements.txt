@@ -18,7 +18,7 @@ dnspython==1.16.0
 docutils==0.15.2
 ecdsa==0.15
 email-validator==1.1.0
-filelock==3.0.12
+filelock==3.20.3
 Flask==1.0.3
 Flask-Admin==1.5.6
 Flask-Cors==3.0.7
